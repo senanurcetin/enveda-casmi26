@@ -6,6 +6,8 @@ A noncommercial research project by Senanur Cetin that retrieves and ranks molec
 
 [Documentation](docs/README.md) · [Architecture](ARCHITECTURE.md) · [Model card](MODEL_CARD.md) · [Data card](DATA_CARD.md) · [Kaggle](kaggle/README.md)
 
+[Kaggle competitions case study](https://senanur-cetin.vercel.app/projects/kaggle-competitions-2026) by [Senanur Çetin](https://senanur-cetin.vercel.app/)
+
 [![Research checks](https://github.com/senanurcetin/enveda-casmi26/actions/workflows/nexus-research-checks.yml/badge.svg)](https://github.com/senanurcetin/enveda-casmi26/actions/workflows/nexus-research-checks.yml)
 
 ## Key results
