@@ -1,4 +1,4 @@
-![NEXUS](../site/assets/nexus-midnight.svg)
+![NEXUSENA](../site/assets/nexusena-midnight.svg)
 
 # Unopened internal-family coverage and reference comparison
 
@@ -6,7 +6,7 @@ This separately registered study protects all previously selected query families
 
 [Protocol](../protocols/unopened-coverage-v1.json) · [Aggregate](unopened_coverage_study.json) · [Authenticated publication](unopened_coverage_publication.json)
 
-![NEXUS unopened-family comparison](../docs/assets/unopened-coverage.png)
+![NEXUSENA unopened-family comparison](../docs/assets/unopened-coverage.png)
 
 [Vector figure](../docs/assets/unopened-coverage.svg) · [PDF](../docs/assets/unopened-coverage.pdf)
 

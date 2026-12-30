@@ -1,4 +1,4 @@
-![NEXUS](../site/assets/nexus-midnight.svg)
+![NEXUSENA](../site/assets/nexusena-midnight.svg)
 
 # Family-purged external evaluation and C3 budgets
 
@@ -6,7 +6,7 @@ This separately registered experiment evaluates freshly fitted models after remo
 
 [Protocol](../protocols/purged-external-v1.json) · [Execution details](../protocols/purged-external-v1-execution.json) · [Aggregate](purged_external_study.json) · [Authenticated publication](purged_external_publication.json)
 
-![NEXUS coverage and external ranking](../docs/assets/purged-external-study.png)
+![NEXUSENA coverage and external ranking](../docs/assets/purged-external-study.png)
 
 [Vector SVG](../docs/assets/purged-external-study.svg) · [Standalone PDF](../docs/assets/purged-external-study.pdf)
 

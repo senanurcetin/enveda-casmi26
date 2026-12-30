@@ -108,7 +108,7 @@ report['installed_packages']=dict(sorted((d.metadata['Name'],d.version) for d in
 output.write_text(json.dumps(report,indent=2,allow_nan=False)+'\\n')
 print('Completed C3 budget and external-validation aggregates; source and model seal preserved.',flush=True)
 '''.replace("DATASET_LITERAL", repr(DATASETS)).replace("SOURCE_COMMIT", repr(source_commit))
-    nb = new_notebook(cells=[M('''<img src="https://raw.githubusercontent.com/senanurcetin/enveda-casmi26/main/site/assets/nexus-midnight.svg" width="360" alt="NEXUS">
+    nb = new_notebook(cells=[M('''<img src="https://raw.githubusercontent.com/senanurcetin/enveda-casmi26/main/site/assets/nexusena-midnight.svg" width="360" alt="NEXUSENA">
 
 # CASMI26: C3 Expansion and External Validation
 

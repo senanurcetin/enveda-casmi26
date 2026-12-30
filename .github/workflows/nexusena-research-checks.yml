@@ -1,4 +1,4 @@
-name: NEXUS CASMI26 research checks
+name: NEXUSENA CASMI26 research checks
 
 on:
   push:
@@ -99,7 +99,7 @@ on:
       - "scripts/render_bigquery_sql.py"
       - "tests/*_stdlib.py"
       - "tests/*_integration.py"
-      - ".github/workflows/nexus-research-checks.yml"
+      - ".github/workflows/nexusena-research-checks.yml"
   pull_request:
     paths:
       - "**/*.md"
@@ -197,7 +197,7 @@ on:
       - "scripts/render_bigquery_sql.py"
       - "tests/*_stdlib.py"
       - "tests/*_integration.py"
-      - ".github/workflows/nexus-research-checks.yml"
+      - ".github/workflows/nexusena-research-checks.yml"
   workflow_dispatch:
 
 env:

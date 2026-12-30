@@ -9,7 +9,7 @@ python -m http.server 8000
 # Open http://localhost:8000/site/
 ```
 
-Serve the repository root so the static NEXUS dashboard can read committed reports. It loads no model weights and calls no Kaggle, BigQuery or private data API.
+Serve the repository root so the static NEXUSENA dashboard can read committed reports. It loads no model weights and calls no Kaggle, BigQuery or private data API.
 
 For the dependency-free checks, put both the repository root and `src` on `PYTHONPATH` (use `;` as the separator on Windows and `:` on POSIX), then run:
 

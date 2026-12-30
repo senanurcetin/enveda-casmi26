@@ -1,4 +1,4 @@
-<p align="center"><img src="site/assets/nexus-midnight.svg" alt="NEXUS official identity" width="480"></p>
+<p align="center"><img src="site/assets/nexusena-midnight.svg" alt="NEXUSENA official identity" width="480"></p>
 
 # CASMI26 · Molecular Identification Research
 
@@ -8,7 +8,7 @@ A noncommercial research project by Senanur Cetin that retrieves and ranks molec
 
 [Kaggle competitions case study](https://senanur-cetin.vercel.app/projects/kaggle-competitions-2026) by [Senanur Çetin](https://senanur-cetin.vercel.app/)
 
-[![Research checks](https://github.com/senanurcetin/enveda-casmi26/actions/workflows/nexus-research-checks.yml/badge.svg)](https://github.com/senanurcetin/enveda-casmi26/actions/workflows/nexus-research-checks.yml)
+[![Research checks](https://github.com/senanurcetin/enveda-casmi26/actions/workflows/nexusena-research-checks.yml/badge.svg)](https://github.com/senanurcetin/enveda-casmi26/actions/workflows/nexusena-research-checks.yml)
 
 ## Key results
 
@@ -24,11 +24,11 @@ Fresh internal test MRR@25:
 - Purged-reference study: internal C3 truth coverage rose from 13/150 to 17/150 (paired change +0.0267, 95% CI [+0.0067, +0.0533]); expanded external C2/C3 MRR 0.4454/0.0466.
 - Original competition pipeline: **0.309 public MRR@25** (archived 8 October 2026 author logs).
 
-![NEXUS internal research comparisons](docs/assets/advanced-internal-study.png)
+![NEXUSENA internal research comparisons](docs/assets/advanced-internal-study.png)
 
 ## Quick start
 
-Serve the repository root to view the static NEXUS dashboard:
+Serve the repository root to view the static NEXUSENA dashboard:
 
 ```bash
 python -m http.server 8000
@@ -43,7 +43,7 @@ python -m pytest tests -q
 python scripts/check_research_lock.py
 ```
 
-The dashboard reads committed aggregates; it serves no trained model and makes no live Kaggle/BigQuery calls. See [reproducibility](docs/guides/reproducibility.md) for full setup and report regeneration, and [NEXUS logo source](docs/guides/brand-identity.md).
+The dashboard reads committed aggregates; it serves no trained model and makes no live Kaggle/BigQuery calls. See [reproducibility](docs/guides/reproducibility.md) for full setup and report regeneration, and [NEXUSENA logo source](docs/guides/brand-identity.md).
 
 ## Approach
 
@@ -80,7 +80,7 @@ locks/            exact-version, SHA-256 dependency lock
 reports/          aggregate results, publication readbacks and generated reviews
 reports/historical/ archived tuning/validation CSVs; not new study results
 runs/             ignored local outputs; only .gitkeep is tracked
-docs/guides/      reproducibility, data integrity, evaluation and NEXUS identity
+docs/guides/      reproducibility, data integrity, evaluation and NEXUSENA identity
 docs/studies/     executed-study designs and interpretation notes
 docs/assets/      standalone research figures
 site/             static dashboard and logo assets

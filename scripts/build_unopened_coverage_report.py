@@ -9,10 +9,10 @@ def build(tables_only=False):
  record=json.loads((ROOT/'reports/unopened_coverage_publication.json').read_text())
  if record['status']!='pass' or record['aggregate_sha256']!=hashlib.sha256(raw).hexdigest():raise ValueError('Authenticated aggregate required')
  primary=result['primary'];dev=result['seal']['development']
- lines=['![NEXUS](../site/assets/nexus-midnight.svg)','','# Unopened internal-family coverage and reference comparison','',
+ lines=['![NEXUSENA](../site/assets/nexusena-midnight.svg)','','# Unopened internal-family coverage and reference comparison','',
  'This separately registered study protects all previously selected query families and evaluates new internal families. It fits no supervised model and does not establish external or laboratory replication. Candidate truth coverage is not achieved C3 ranking accuracy.','',
  '[Protocol](../protocols/unopened-coverage-v1.json) · [Aggregate](unopened_coverage_study.json) · [Authenticated publication](unopened_coverage_publication.json)','',
- '![NEXUS unopened-family comparison](../docs/assets/unopened-coverage.png)','',
+ '![NEXUSENA unopened-family comparison](../docs/assets/unopened-coverage.png)','',
  '[Vector figure](../docs/assets/unopened-coverage.svg) · [PDF](../docs/assets/unopened-coverage.pdf)','',
  f"Development molecules: 100; test molecules: 300. Development recommendation: **{dev['recommendation']}**, with {dev['gains']} gains and {dev['losses']} losses versus expanded. Both larger budgets remain reported regardless of this choice.",'',
  '## C3 candidate coverage','','| Fixed policy | Covered / all test molecules | Mean candidates | Maximum candidates |','|---|---:|---:|---:|']
@@ -31,7 +31,7 @@ def build(tables_only=False):
   import matplotlib
   matplotlib.use('Agg')
   import matplotlib.pyplot as plt
-  fig,axes=plt.subplots(1,2,figsize=(12,6),facecolor='#0B0F19');fig.suptitle('NEXUS / CASMI26 · Unopened internal families',color='#00E0FF',fontsize=17)
+  fig,axes=plt.subplots(1,2,figsize=(12,6),facecolor='#0B0F19');fig.suptitle('NEXUSENA / CASMI26 · Unopened internal families',color='#00E0FF',fontsize=17)
   for ax in axes:
    ax.set_facecolor('#0B0F19');ax.tick_params(colors='#B9C5CE')
    for spine in ax.spines.values():spine.set_color('#344456')

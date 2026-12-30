@@ -1,4 +1,4 @@
-"""Safely render NEXUS read-only CASMI26 BigQuery SQL templates.
+"""Safely render NEXUSENA read-only CASMI26 BigQuery SQL templates.
 
 No credentials or datasets are accessed here. Execute via bq CLI after
 inspecting the rendered SQL and a BigQuery dry run.

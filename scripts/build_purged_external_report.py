@@ -50,7 +50,7 @@ def figures(result):
     axes[1].set_title("B / External ranking", loc="left", color="#F1F6FC", pad=18)
     axes[1].legend(frameon=False, labelcolor="#C1CBD6", loc="lower right")
     primary = result["primary"]
-    figure.text(.07, .95, "NEXUS / CASMI26", color="#00E0FF", fontsize=11, weight="bold")
+    figure.text(.07, .95, "NEXUSENA / CASMI26", color="#00E0FF", fontsize=11, weight="bold")
     figure.text(.07, .90, "Fresh training · family-purged external evaluation", color="#F1F6FC", fontsize=20, weight="bold")
     figure.text(.07, .86, f"300 train / 100 development / 150 internal test · {result['external_population']['n_molecules']} external molecules · eight fresh learned artifacts", color="#B7C4D3", fontsize=10)
     figure.text(.07, .10, f"Primary internal C3 coverage change: {primary['delta_coverage']:+.4f} [{primary['ci_low']:+.4f}, {primary['ci_high']:+.4f}]", color="#E5EDF6", fontsize=11)
@@ -59,8 +59,8 @@ def figures(result):
     figure.subplots_adjust(left=.15, right=.97, top=.77, bottom=.23, wspace=.6)
     folder = ROOT / "docs/assets"
     figure.savefig(folder / "purged-external-study.png", dpi=200)
-    figure.savefig(folder / "purged-external-study.svg", metadata={"Date": None, "Creator": "NEXUS CASMI research"})
-    figure.savefig(folder / "purged-external-study.pdf", metadata={"CreationDate": None, "ModDate": None, "Creator": "NEXUS CASMI research"})
+    figure.savefig(folder / "purged-external-study.svg", metadata={"Date": None, "Creator": "NEXUSENA CASMI research"})
+    figure.savefig(folder / "purged-external-study.pdf", metadata={"CreationDate": None, "ModDate": None, "Creator": "NEXUSENA CASMI research"})
     plt.close(figure)
 
 
@@ -71,10 +71,10 @@ def build(*, tables_only=False):
     if publication["status"] != "pass" or publication["aggregate_artifact_sha256"] != hashlib.sha256(raw).hexdigest():
         raise ValueError("Authenticated aggregate publication required before reporting")
     purge, primary, choice = result["purged_training"], result["primary"], result["training_seal"]["development_choice"]
-    lines = ["![NEXUS](../site/assets/nexus-midnight.svg)", "", "# Family-purged external evaluation and C3 budgets", "",
+    lines = ["![NEXUSENA](../site/assets/nexusena-midnight.svg)", "", "# Family-purged external evaluation and C3 budgets", "",
         "This separately registered experiment evaluates freshly fitted models after removing selected external chemical families and molecular identities from the entire training/reference corpus. Original-snapshot source novelty feasibility remains unsuccessful: MassBank leaves 0/491 novel molecules and expanded GNPS leaves only 7/936. These findings are preserved; this study estimates generalization relative to a new purged training snapshot.", "",
         "[Protocol](../protocols/purged-external-v1.json) · [Execution details](../protocols/purged-external-v1-execution.json) · [Aggregate](purged_external_study.json) · [Authenticated publication](purged_external_publication.json)", "",
-        "![NEXUS coverage and external ranking](../docs/assets/purged-external-study.png)", "",
+        "![NEXUSENA coverage and external ranking](../docs/assets/purged-external-study.png)", "",
         "[Vector SVG](../docs/assets/purged-external-study.svg) · [Standalone PDF](../docs/assets/purged-external-study.pdf)", "",
         "## Training/reference purge", "", "| Quantity | Count |", "|---|---:|",
         f"| Original training spectra | {purge['original_training_rows']:,} |",

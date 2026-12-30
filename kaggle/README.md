@@ -1,6 +1,6 @@
 # Kaggle research publications
 
-Ten owned publications have completed authenticated source/status readback. They use NEXUS identity and disabled-internet execution; their scientific scopes differ. None is a new competition submission.
+Ten owned publications have completed authenticated source/status readback. They use NEXUSENA identity and disabled-internet execution; their scientific scopes differ. None is a new competition submission.
 
 | Publication | Bundle | Evidence |
 |---|---|---|

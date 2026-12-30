@@ -2,7 +2,7 @@
 
 This post hoc descriptive analysis reuses the authenticated completed internal test. It fits no weights, opens no new test set and selects no model. The original scores, protocol and source snapshots remain frozen.
 
-![NEXUS candidate and ranking loss accounting](../docs/assets/candidate-loss-budget.png)
+![NEXUSENA candidate and ranking loss accounting](../docs/assets/candidate-loss-budget.png)
 
 [Vector SVG](../docs/assets/candidate-loss-budget.svg) · [PDF](../docs/assets/candidate-loss-budget.pdf)
 

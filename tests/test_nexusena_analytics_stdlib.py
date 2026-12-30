@@ -1,4 +1,4 @@
-"""NEXUS analytics asset and SQL renderer integrity smoke tests."""
+"""NEXUSENA analytics asset and SQL renderer integrity smoke tests."""
 import json
 import unittest
 from html.parser import HTMLParser
@@ -59,8 +59,8 @@ class AnalyticsAssetTests(unittest.TestCase):
 
     def test_site_contains_approved_logo_and_source_links(self):
         page = (ROOT / "site/index.html").read_text()
-        logo = (ROOT / "site/assets/nexus-official.svg").read_text()
-        self.assertIn('src="assets/nexus-official.svg"', page)
+        logo = (ROOT / "site/assets/nexusena-official.svg").read_text()
+        self.assertIn('src="assets/nexusena-official.svg"', page)
         self.assertIn("../reports/data_profile.json", page)
         self.assertIn("NOT LIVE DATA", page)
         self.assertTrue(logo.strip().startswith("<svg"))
