@@ -1,12 +1,20 @@
 {
-  "checked_at": "2026-10-29T17:27:11.598237+00:00",
+  "checked_at": "2026-12-30T18:22:06+00:00",
   "id": "senanuretin/casmi26-fresh-training-family-holdout",
   "url": "https://www.kaggle.com/code/senanuretin/casmi26-fresh-training-family-holdout",
   "latest_run_status": "COMPLETE",
   "public": true,
   "source_matches": true,
-  "source_sha256": "934b4860d1bc1257178fc44e60181941e83d5e57762435e193630f06ca15651d",
+  "source_sha256": "cf75c395515a5a63829d186c2b636528537954bef05791bbac8937eb2edc0e5c",
+  "published_version": 3,
   "aggregate_artifact_sha256": "9f6ebf28dccf433dc4a8077f907535d11d775ac5e4700ca0760fc9b18f2c8ee9",
   "status": "pass",
-  "scope": "Fresh supervised weights and sealed internal chemical-family holdout; not external validation or competition scoring"
+  "scope": "Fresh supervised weights and sealed internal chemical-family holdout; not external validation or competition scoring",
+  "executed_study": {
+    "version": 2,
+    "checked_at": "2026-10-29T17:27:11.598237+00:00",
+    "source_sha256": "934b4860d1bc1257178fc44e60181941e83d5e57762435e193630f06ca15651d",
+    "change_since": "Logo address and alternative text in cell 1; study code unchanged",
+    "note": "The published version was saved without a run, so its output file stays with the executed version. The aggregate artifact hash belongs to the executed version."
+  }
 }

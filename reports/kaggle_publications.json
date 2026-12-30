@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-25T17:15:28.786616+00:00",
+  "checked_at": "2026-12-30T18:22:05+00:00",
   "publications": [
     {
       "id": "senanuretin/casmi26-a-bigger-candidate-pool-lowered-my-score",
@@ -7,9 +7,10 @@
       "status": "pass",
       "latest_run_status": "COMPLETE",
       "source_matches": true,
-      "source_sha256": "111a626960ed3f04b2f7eb734794a183c73562fb659ee3c2edc04f71cce5708b",
+      "source_sha256": "1b551219cfea1bd2e6126b6d775a00c366cd01be7c93221c8499fda046216623",
       "public": true,
-      "scope": "Notebook demonstration and historical analysis; no full corrected-pipeline evaluation or competition submission"
+      "scope": "Notebook demonstration and historical analysis; no full corrected-pipeline evaluation or competition submission",
+      "published_version": 6
     },
     {
       "id": "senanuretin/casmi26-your-ranker-learns-how-you-built-the-pool",
@@ -17,9 +18,10 @@
       "status": "pass",
       "latest_run_status": "COMPLETE",
       "source_matches": true,
-      "source_sha256": "6ca1715b6e131bfca9edc4096275599a0dff188173e44cf9fbbd85b1401dc6ea",
+      "source_sha256": "d3630b44290686ffd485d5004ab96b8156ab73d198fc117199c4d76ef0b9b1f2",
       "public": true,
-      "scope": "Notebook demonstration and historical analysis; no full corrected-pipeline evaluation or competition submission"
+      "scope": "Notebook demonstration and historical analysis; no full corrected-pipeline evaluation or competition submission",
+      "published_version": 8
     }
   ],
   "status": "pass"

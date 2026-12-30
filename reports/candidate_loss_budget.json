@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "POSTHOC_DESCRIPTIVE_AGGREGATE_DECOMPOSITION",
   "source_artifact_sha256": "9f6ebf28dccf433dc4a8077f907535d11d775ac5e4700ca0760fc9b18f2c8ee9",
-  "publication_source_sha256": "934b4860d1bc1257178fc44e60181941e83d5e57762435e193630f06ca15651d",
+  "publication_source_sha256": "cf75c395515a5a63829d186c2b636528537954bef05791bbac8937eb2edc0e5c",
   "scope": "Unperturbed frozen internal test; no fitting, new test, selection or causal intervention",
   "identity": "1 = observed_mrr + within_coverage_ranking_loss + coverage_loss",
   "models": {
