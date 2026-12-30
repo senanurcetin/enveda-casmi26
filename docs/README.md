@@ -1,6 +1,6 @@
 # Documentation
 
-CASMI26 is a noncommercial molecular-identification research project by Senanur Cetin under the NEXUS identity. Documentation describes the current implementation and distinguishes historical competition results, completed internal and purged-reference external experiments, and unresolved laboratory-replication questions.
+CASMI26 is a noncommercial molecular-identification research project by Senanur Cetin under the NEXUSENA identity. Documentation describes the current implementation and distinguishes historical competition results, completed internal and purged-reference external experiments, and unresolved laboratory-replication questions.
 
 | Purpose | Document |
 |---|---|
@@ -9,7 +9,7 @@ CASMI26 is a noncommercial molecular-identification research project by Senanur 
 | Setup, checks and report regeneration | [Reproducibility](guides/reproducibility.md) |
 | Source reconciliation, spectrum stores and fingerprint provenance | [Data integrity](guides/data-integrity.md) |
 | Knockouts, controls, pairing, uncertainty and coverage | [Evaluation methodology](guides/evaluation.md) |
-| Approved logo, palette and attribution | [NEXUS identity](guides/brand-identity.md) |
+| Approved logo, palette and attribution | [NEXUSENA identity](guides/brand-identity.md) |
 | Model attribution and intended use | [Model card](../MODEL_CARD.md) |
 | Dataset access, information boundaries and licensing | [Data card](../DATA_CARD.md) |
 | Executed checks and their scope | [Verification](verification.md) |

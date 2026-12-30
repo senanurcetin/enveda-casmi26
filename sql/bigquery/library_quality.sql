@@ -1,4 +1,4 @@
--- NEXUS CASMI26 | BigQuery training-data QA and library profile.
+-- NEXUSENA CASMI26 | BigQuery training-data QA and library profile.
 --
 -- Contract: a BigQuery table loaded from the official train.parquet with
 -- original column names, including repeated FLOAT64 ms2_mzs and

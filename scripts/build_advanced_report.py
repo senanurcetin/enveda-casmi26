@@ -1,4 +1,4 @@
-"""Render verified internal-study tables and standalone NEXUS research figures."""
+"""Render verified internal-study tables and standalone NEXUSENA research figures."""
 from __future__ import annotations
 
 import json
@@ -66,7 +66,7 @@ def figures(result):
     ax.set_xlabel("C2 ΔMRR versus fresh full model · joint 95% intervals")
     ax.set_title("B / Fixed-family secondary diagnostics", loc="left", pad=20, fontsize=11, color="#F1F6FC")
     primary = result["primary"]
-    figure.text(.07, .95, "NEXUS / CASMI26", color="#00E0FF", fontsize=11, weight="bold")
+    figure.text(.07, .95, "NEXUSENA / CASMI26", color="#00E0FF", fontsize=11, weight="bold")
     figure.text(.07, .905, "Fresh training · internal chemical-family holdout", color="#F1F6FC", fontsize=20, weight="bold")
     figure.text(.07, .865, "600 train / 150 development / 250 test queries · all learned fingerprint/ranker weights fitted from scratch", color="#B7C4D3", fontsize=10)
     figure.text(.07, .075, f"Primary C2 full − D1+D2: {primary['delta_mrr']:+.4f} [{primary['ci_low']:+.4f}, {primary['ci_high']:+.4f}]", color="#E5EDF6", fontsize=11)
@@ -75,8 +75,8 @@ def figures(result):
     figure.subplots_adjust(left=.14, right=.97, top=.78, bottom=.20, wspace=.85)
     folder = ROOT / "docs/assets"
     figure.savefig(folder / "advanced-internal-study.png", dpi=200)
-    figure.savefig(folder / "advanced-internal-study.svg", metadata={"Date": None, "Creator": "NEXUS CASMI research"})
-    figure.savefig(folder / "advanced-internal-study.pdf", metadata={"CreationDate": None, "ModDate": None, "Creator": "NEXUS CASMI research"})
+    figure.savefig(folder / "advanced-internal-study.svg", metadata={"Date": None, "Creator": "NEXUSENA CASMI research"})
+    figure.savefig(folder / "advanced-internal-study.pdf", metadata={"CreationDate": None, "ModDate": None, "Creator": "NEXUSENA CASMI research"})
     plt.close(figure)
 
 
@@ -89,7 +89,7 @@ def build(*, tables_only=False):
              "Every fingerprint network and LambdaRank model was fitted from a fresh seeded initialization. "
              "The final test was opened only after all rankers, feature lists and learned artifact hashes were sealed. "
              "This is an internal query-family benchmark, not newly acquired external/laboratory validation or a competition score.", "",
-             "![NEXUS internal benchmark and paired diagnostics](../docs/assets/advanced-internal-study.png)", "",
+             "![NEXUSENA internal benchmark and paired diagnostics](../docs/assets/advanced-internal-study.png)", "",
              "[Vector SVG](../docs/assets/advanced-internal-study.svg) · [Standalone PDF](../docs/assets/advanced-internal-study.pdf)", "",
              "## Predeclared population and fitting lineage", "",
              "| Partition | Molecules / families |", "|---|---:|"]

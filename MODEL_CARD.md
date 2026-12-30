@@ -1,6 +1,6 @@
 # Model card — CASMI26 retrieval and ranking
 
-**Owner:** Senanur Cetin / NEXUS. **Scope:** noncommercial molecular identification research. **Reviewed:** 2 November 2026.
+**Owner:** Senanur Cetin / NEXUSENA. **Scope:** noncommercial molecular identification research. **Reviewed:** 2 November 2026.
 
 ## Intended use and components
 
@@ -40,7 +40,7 @@ The separate purged-reference study's primary internal C3 coverage change is +0.
 - Frozen-model controls diagnose the original weights; their full training lineage is not independently attested. Current source corrections do not silently rewrite historical executed snapshots.
 - Isomers, incorrect adducts, contamination, missing references and generated-structure errors can produce confident-looking incorrect rankings. Negative controls are diagnostics; some simple baselines improve under blank spectra.
 
-These results do not establish state-of-the-art performance, independent laboratory replication, production readiness or suitability for consequential chemical decisions. Source code, datasets, third-party models and the NEXUS identity have separate rights and attribution. [Data card](DATA_CARD.md) · [Dated verification](docs/verification.md).
+These results do not establish state-of-the-art performance, independent laboratory replication, production readiness or suitability for consequential chemical decisions. Source code, datasets, third-party models and the NEXUSENA identity have separate rights and attribution. [Data card](DATA_CARD.md) · [Dated verification](docs/verification.md).
 
 ## Completed unopened-family reference comparison
 

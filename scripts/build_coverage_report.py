@@ -67,7 +67,7 @@ def figures(report):
     for spine in ax.spines.values():
         spine.set_visible(False)
     ax.legend(loc="upper center", bbox_to_anchor=(.5, 1.25), ncol=3, frameon=False, labelcolor="#C1CBD6", fontsize=9)
-    fig.text(.08, .94, "NEXUS / CASMI26", color="#00E0FF", fontsize=11, weight="bold")
+    fig.text(.08, .94, "NEXUSENA / CASMI26", color="#00E0FF", fontsize=11, weight="bold")
     fig.text(.08, .87, "Where the fresh full model loses MRR", color="#F1F6FC", fontsize=20, weight="bold")
     c3 = report["models"]["full"]["C3"]
     fig.text(.08, .09, f"C3: {c3['truth_candidates_absent']}/250 truths absent; {c3['top25_hits']}/{c3['truth_candidates_present']} covered truths reach top 25; {c3['top1_hits']} rank first.", color="#C1CBD6", fontsize=11)
@@ -87,7 +87,7 @@ def build(*, tables_only=False):
     text = ["# Candidate coverage and ranking loss", "",
             "This post hoc descriptive analysis reuses the authenticated completed internal test. It fits no weights, "
             "opens no new test set and selects no model. The original scores, protocol and source snapshots remain frozen.", "",
-            "![NEXUS candidate and ranking loss accounting](../docs/assets/candidate-loss-budget.png)", "",
+            "![NEXUSENA candidate and ranking loss accounting](../docs/assets/candidate-loss-budget.png)", "",
             "[Vector SVG](../docs/assets/candidate-loss-budget.svg) · [PDF](../docs/assets/candidate-loss-budget.pdf)", "",
             "## Full model: exact loss accounting", "",
             "`1 = observed MRR + loss within covered candidates + loss from absent truth candidates`.", "",

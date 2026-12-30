@@ -2,7 +2,7 @@
 
 Every fingerprint network and LambdaRank model was fitted from a fresh seeded initialization. The final test was opened only after all rankers, feature lists and learned artifact hashes were sealed. This is an internal query-family benchmark, not newly acquired external/laboratory validation or a competition score.
 
-![NEXUS internal benchmark and paired diagnostics](../docs/assets/advanced-internal-study.png)
+![NEXUSENA internal benchmark and paired diagnostics](../docs/assets/advanced-internal-study.png)
 
 [Vector SVG](../docs/assets/advanced-internal-study.svg) · [Standalone PDF](../docs/assets/advanced-internal-study.pdf)
 

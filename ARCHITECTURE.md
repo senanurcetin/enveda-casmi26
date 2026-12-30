@@ -14,7 +14,7 @@ flowchart LR
     F --> G[D3 fingerprint and D4 fragment evidence]
     G --> H[LambdaRank and metric-aware ranked output]
     H --> I[Knockout evaluation and paired controls]
-    I --> J[Aggregate evidence and static NEXUS dashboard]
+    I --> J[Aggregate evidence and static NEXUSENA dashboard]
 ```
 
 ## Implementation map
