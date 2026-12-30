@@ -1,8 +1,16 @@
 {
-  "checked_at": "2026-11-02T13:27:40.145398+00:00",
+  "checked_at": "2026-12-30T18:22:05+00:00",
   "status": "pass",
-  "source_sha256": "fd60fd1b3e51001549a7eaebff9eb2a3e086defc0eef58e1dc148802932ba630",
+  "source_sha256": "d8bc255f7f1df7f5d671586d99155203e0208f8300a7a40671a7e88e024d5bfc",
+  "published_version": 2,
   "aggregate_sha256": "1a09b7ead4bd3902656c8dc0020a27188e6902101ca8adfaf5cdbe6c9c8b824b",
   "url": "https://www.kaggle.com/code/senanuretin/casmi26-unopened-family-coverage",
-  "scope": "Unopened internal query-family coverage and nonlearned C1 comparison; no laboratory replication or learned-model improvement claim"
+  "scope": "Unopened internal query-family coverage and nonlearned C1 comparison; no laboratory replication or learned-model improvement claim",
+  "executed_study": {
+    "version": 1,
+    "checked_at": "2026-11-02T13:27:40.145398+00:00",
+    "source_sha256": "fd60fd1b3e51001549a7eaebff9eb2a3e086defc0eef58e1dc148802932ba630",
+    "change_since": "Logo address and alternative text in cell 1; study code unchanged",
+    "note": "The published version was saved without a run, so its output file stays with the executed version. The aggregate artifact hash belongs to the executed version."
+  }
 }

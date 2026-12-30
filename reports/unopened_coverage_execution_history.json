@@ -23,6 +23,16 @@
       "implementation_commit": "917ad06",
       "completed_at": "2026-10-30T18:01:23.098504+00:00",
       "aggregate_sha256": "1a09b7ead4bd3902656c8dc0020a27188e6902101ca8adfaf5cdbe6c9c8b824b"
+    },
+    {
+      "version": 2,
+      "status": "PRESENTATION_ONLY_NOT_RUN",
+      "source_sha256": "d8bc255f7f1df7f5d671586d99155203e0208f8300a7a40671a7e88e024d5bfc",
+      "outcomes_inspected": false,
+      "scope": "NEXUSENA logo address and alternative text in cell 1. Saved without a run; version 1 supplies the results.",
+      "checked_at": "2026-12-30T18:22:05+00:00",
+      "source_matches": true,
+      "public": true
     }
   ],
   "url": "https://www.kaggle.com/code/senanuretin/casmi26-unopened-family-coverage"

@@ -50,7 +50,7 @@ The two explanatory publications and source/content audits use CPU. The retrospe
 
 ## Completed-source policy
 
-Frozen model-study builders verify their completed embedded source instead of regenerating it from changing main-branch code. Version 1 of the fresh study was superseded before score inspection after a synthetic generated-cache counterexample; version 2 supplies the authenticated results. [Protocol, amendment and limits](../docs/studies/fresh-training-family-holdout.md).
+Frozen model-study builders verify their completed embedded source instead of regenerating it from changing main-branch code. Version 1 of the fresh study was superseded before score inspection after a synthetic generated-cache counterexample; version 2 supplies the authenticated results. The versions published on 30 December 2026 change only the NEXUSENA logo and brand text. Where such a version was saved without a run, its output file stays with the earlier version; `executed_study` in each publication record names that version and its source hash. [Protocol, amendment and limits](../docs/studies/fresh-training-family-holdout.md).
 
 New execution requires an intentionally prepared, separately declared experiment and available free compute/input permissions. Do not push a modified bundle over a completed evidence record or tune against the finished test. Credentials, licensed inputs, private row outputs and weights stay outside Git. Historical auto-submit helpers are not publication-maintenance commands. [Report ownership](../reports/README.md) · [Reproducibility](../docs/guides/reproducibility.md).
 

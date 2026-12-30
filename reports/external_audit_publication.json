@@ -1,13 +1,21 @@
 {
-  "checked_at": "2026-10-29T17:27:11.030703+00:00",
+  "checked_at": "2026-12-30T18:22:06+00:00",
   "id": "senanuretin/casmi26-massbank-external-independence",
   "public": true,
   "url": "https://www.kaggle.com/code/senanuretin/casmi26-massbank-external-independence",
   "latest_run_status": "COMPLETE",
   "source_matches": true,
-  "source_sha256": "221a9f332495ef264cfb2c4e128693544ee9a62e44db0326b62f727c382b090d",
+  "source_sha256": "e1a2bcadf730d44892af80f682a9bc3d6e08c646d2a00366808f6c99330dfd72",
+  "published_version": 3,
   "aggregate_artifact_sha256": "22ea8a8b213684e3868cef6548dc18c894ae0dd480f400b7c9136e27acde499e",
   "status": "pass",
   "scientific_status": "EXTERNAL_INDEPENDENCE_NOT_ESTABLISHED",
-  "scope": "External source independence feasibility only; no model outcome evidence"
+  "scope": "External source independence feasibility only; no model outcome evidence",
+  "executed_study": {
+    "version": 2,
+    "checked_at": "2026-10-29T17:27:11.030703+00:00",
+    "source_sha256": "221a9f332495ef264cfb2c4e128693544ee9a62e44db0326b62f727c382b090d",
+    "change_since": "Logo address and alternative text in cell 1; study code unchanged",
+    "note": "The published version was run again on Kaggle, but its output file was not compared with this record. The aggregate artifact hash belongs to the executed version."
+  }
 }

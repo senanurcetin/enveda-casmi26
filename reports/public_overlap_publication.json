@@ -1,12 +1,20 @@
 {
-  "checked_at": "2026-10-29T17:27:11.105446+00:00",
+  "checked_at": "2026-12-30T18:22:04+00:00",
   "id": "senanuretin/casmi26-exact-public-example-overlap-audit",
   "url": "https://www.kaggle.com/code/senanuretin/casmi26-exact-public-example-overlap-audit",
   "latest_run_status": "COMPLETE",
   "public": true,
   "source_matches": true,
-  "source_sha256": "7bc858ecbadd9e7d2ec9ada2ca99c987b7b024424b41ab0bec575a225fda349e",
+  "source_sha256": "684293f307da45b6ae77e1d5a652a72b0ce03d6925dc6ea3c901322eeebdd94a",
+  "published_version": 2,
   "aggregate_artifact_sha256": "1884f12c133da90612ab9312ad267a8d533fed9057e08a972775fe89ab2be895",
   "status": "pass",
-  "scope": "Executed public-example content audit; no hidden-test or model-performance claim"
+  "scope": "Executed public-example content audit; no hidden-test or model-performance claim",
+  "executed_study": {
+    "version": 1,
+    "checked_at": "2026-10-29T17:27:11.105446+00:00",
+    "source_sha256": "7bc858ecbadd9e7d2ec9ada2ca99c987b7b024424b41ab0bec575a225fda349e",
+    "change_since": "Brand name, logo address and alternative text in cells 1 and 2; study code unchanged",
+    "note": "The published version was run again on Kaggle, but its output file was not compared with this record. The aggregate artifact hash belongs to the executed version."
+  }
 }

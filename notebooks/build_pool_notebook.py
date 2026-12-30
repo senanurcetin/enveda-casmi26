@@ -21,6 +21,8 @@ If the answer is not in your candidate pool, your ranker scores 0 on that molecu
 | + PubChemLite + ChEBI + LIPID MAPS | +415 k | 0.268 (−0.005) |
 | + PubChemLite + top-250k PubChem compounds by PubMed count | +567 k | **0.252 (−0.021)** |
 
+*New structures* are counts from my full pipeline's pool build. The rebuild in section 2 of this notebook applies its own filters and arrives at slightly smaller additions (about +351 k, +405 k and +557 k).
+
 Two of the three additions *hurt*. My validation set got all three wrong: it said PubChemLite would **hurt**, and that the other two would change nothing.
 
 This notebook diagnoses candidate coverage and decoy density from the competition data on CPU. The leaderboard tables are quoted historical results. It then shows the validation set that *did* track these leaderboard moves, and how to build one.
@@ -163,7 +165,7 @@ A(M(r'''## 3. Why my validation set was blind, and the one that was not
 
 My first validation set (**V-in**) was the natural choice: the 250 structures of `enveda-np-examples`, the only data measured on the test instrument. For each of them I rebuilt the Class-2 situation: I removed every spectrum of the structure from every library and kept it in the pool.
 
-It rejected PubChemLite (−0.035 on Class 2, the only effect it can see is the cost) and saw nothing for the other two (+0.001, −0.009). Two reasons, both visible in the data:
+It rejected PubChemLite: −0.035 on Class 2 with the original ranker (0.662 → 0.627), and −0.043 after retraining it on the larger pool (0.619, the value in the table below). The only effect it can see is the cost. It saw almost nothing for the other two (+0.001, −0.009 against the retrained PubChemLite run). Two reasons, both visible in the data:
 - the hosts describe these as *deliberately common* natural products. They have many close relatives in the libraries, so the answer usually sits far ahead of any new isomer;
 - 249 of the 250 answers are in COCONUT, so V-in can never see the *benefit* of a new source either.
 

@@ -1,12 +1,20 @@
 {
-  "checked_at": "2026-10-29T17:27:11.218008+00:00",
+  "checked_at": "2026-12-30T18:22:06+00:00",
   "id": "senanuretin/casmi26-corrected-models-and-negative-controls",
   "url": "https://www.kaggle.com/code/senanuretin/casmi26-corrected-models-and-negative-controls",
   "latest_run_status": "COMPLETE",
   "public": true,
   "source_matches": true,
-  "source_sha256": "7269152702a91ad3872424ff96ff2f29bc386b3eb574f7e3877b030a04c3fade",
+  "source_sha256": "66028165f9eab68bc5b5441bd32044c62dd99bb7b0f028c956239c622df03973",
+  "published_version": 4,
   "aggregate_artifact_sha256": "32a2211c52f1f0c5f85d7556e84e12df0a917a140a50597be1ef055d8fe7055e",
   "status": "pass",
-  "scope": "Retrospective frozen-model diagnostics; not a new untouched generalization score"
+  "scope": "Retrospective frozen-model diagnostics; not a new untouched generalization score",
+  "executed_study": {
+    "version": 3,
+    "checked_at": "2026-10-29T17:27:11.218008+00:00",
+    "source_sha256": "7269152702a91ad3872424ff96ff2f29bc386b3eb574f7e3877b030a04c3fade",
+    "change_since": "Logo address and alternative text in cell 1; study code unchanged",
+    "note": "The published version was saved without a run, so its output file stays with the executed version. The aggregate artifact hash belongs to the executed version."
+  }
 }

@@ -294,7 +294,7 @@ I submitted the full pipeline with and without the membership priors (same code 
 | ranker **with** membership priors | 0.680 | 0.676 | 0.245 |
 | ranker **without** membership priors | 0.839 | 0.662 | **0.258** |
 
-The leaderboard orders the three exactly as the knockout validation does, and removing the priors helped on the hidden test too. One comparison on the public split is not proof, and the absolute validation numbers are clearly optimistic (V-in's natural products are deliberately common, with close analogs in the libraries) — but the direction held.
+The leaderboard orders the three as the mean of V-in C1 and C2 does (0.58, 0.68, 0.75); neither class gives that order on its own. Removing the priors helped on the hidden test too. One comparison on the public split is not proof, and the absolute validation numbers are clearly optimistic (V-in's natural products are deliberately common, with close analogs in the libraries) — but the direction held.
 
 ## Takeaways
 

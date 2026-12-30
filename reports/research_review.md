@@ -92,7 +92,7 @@ Source: [reports/research_environment_validation.json](../reports/research_envir
 
 Post hoc algebraic decomposition of the authenticated frozen internal test. C3: 224/250 truths absent, 24/26 covered truths in top 25, 6 rank first. Existing-list oracle ceiling 0.1040 MRR versus observed 0.0373. Conditional metrics retain explicit denominators; no new validation, causal gain or model promotion.
 
-Source: [reports/candidate_loss_budget.json](../reports/candidate_loss_budget.json). SHA-256 (UTF-8 / LF): `8df9ff35b89ba55de2617ee385c90bf237ed838f8762e28600891dac093d06d6`.
+Source: [reports/candidate_loss_budget.json](../reports/candidate_loss_budget.json). SHA-256 (UTF-8 / LF): `48497b7332d18f70c0b0ec4b53febdfa6df540b41642f9f494f5d65b95809d21`.
 
 ## Fail-closed numerical rank contracts — implemented
 

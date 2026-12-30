@@ -18,6 +18,16 @@
       "experimental_scores_inspected": true,
       "aggregate_artifact_sha256": "9f6ebf28dccf433dc4a8077f907535d11d775ac5e4700ca0760fc9b18f2c8ee9",
       "publication_record": "reports/advanced_publication.json"
+    },
+    {
+      "version": 3,
+      "source_sha256": "cf75c395515a5a63829d186c2b636528537954bef05791bbac8937eb2edc0e5c",
+      "last_observed_status": "COMPLETE",
+      "scientific_status": "PRESENTATION_ONLY_NOT_RUN",
+      "experimental_scores_inspected": false,
+      "reason": "NEXUSENA logo address and alternative text in cell 1. Saved without a run; version 2 supplies the results.",
+      "checked_at": "2026-12-30T18:22:06+00:00",
+      "publication_record": "reports/advanced_publication.json"
     }
   ]
 }
