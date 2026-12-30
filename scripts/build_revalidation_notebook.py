@@ -114,7 +114,7 @@ print('Completed corrected-protocol retrospective revalidation and negative cont
 for model, block in report['models'].items():
     print(model, {mode:{cls:round(values['mrr'],5) for cls,values in classes.items()} for mode,classes in block['conditions'].items()})
 """.replace("DATASET_JSON", repr(DATASETS))
-    nb = new_notebook(cells=[M("""<img src="https://raw.githubusercontent.com/senanurcetin/enveda-casmi26/main/site/assets/nexusena-midnight.svg" width="360" alt="NEXUSENA research identity">
+    nb = new_notebook(cells=[M("""<img src="https://raw.githubusercontent.com/senanurcetin/enveda-casmi26/main/site/assets/nexus-midnight.svg" width="360" alt="NEXUS research identity">
 
 # CASMI26: Corrected Models and Negative Controls
 

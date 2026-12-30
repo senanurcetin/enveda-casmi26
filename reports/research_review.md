@@ -68,7 +68,7 @@ Source: [reports/revalidation_study.json](../reports/revalidation_study.json). S
 
 Completed public-source external-family holdout relative to a rebuilt purged training corpus is reported separately. New laboratory acquisition and independently authenticated identity/measurement replication remain unavailable; shared candidate knowledge limits unseen-chemistry claims.
 
-Source: [MODEL_CARD.md](../MODEL_CARD.md). SHA-256 (UTF-8 / LF): `242ed10cd97c57a038d180325f86fa682abe5c136dddbfab4f26b7ea7066f4f2`.
+Source: [MODEL_CARD.md](../MODEL_CARD.md). SHA-256 (UTF-8 / LF): `4ca8e7778662f287c28cbd2bd3ab176d3944fd09e338d1787dcf04aa654781f2`.
 
 ## Fresh training and sealed internal query families — measured
 
@@ -80,7 +80,7 @@ Source: [reports/advanced_study.json](../reports/advanced_study.json). SHA-256 (
 
 27 prespecified contrasts share paired joint intervals. C2 D1/D2/D4/generator-feature removals reduce performance; D3 and NP-score effects remain unresolved. Blank/shuffle C2 deltas -0.5119/-0.0936. C3 truth coverage only 26/250.
 
-Source: [reports/advanced_review.md](../reports/advanced_review.md). SHA-256 (UTF-8 / LF): `d229b13eb1b274b4222bdf067e56ca48a565aeece693b20803dafaea8e005fa4`.
+Source: [reports/advanced_review.md](../reports/advanced_review.md). SHA-256 (UTF-8 / LF): `5e914fcba7f6911d6ba9b021e52a79e71474de50236070fbc3cfe299a4484507`.
 
 ## Hash-locked and installed scientific environment — implemented
 

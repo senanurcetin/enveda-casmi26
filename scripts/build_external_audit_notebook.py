@@ -75,7 +75,7 @@ report['execution']={'platform':'Kaggle','internet_enabled':False,'gpu_enabled':
 output.write_text(json.dumps(report,indent=2,allow_nan=False)+'\\n')
 print('Aggregate external feasibility evidence exported; no raw source records or model outcomes exported.')
 '''.replace("SOURCE_LITERAL", repr(json.dumps(sources))).replace("PROTOCOL_LITERAL", repr(protocol)).replace("EXTERNAL_FILENAME", repr(external_filename)).replace("REGISTERED_COMMIT", repr(registered_commit))
-    nb = new_notebook(cells=[new_markdown_cell('''<img src="https://raw.githubusercontent.com/senanurcetin/enveda-casmi26/main/site/assets/nexusena-midnight.svg" width="360" alt="NEXUSENA">
+    nb = new_notebook(cells=[new_markdown_cell('''<img src="https://raw.githubusercontent.com/senanurcetin/enveda-casmi26/main/site/assets/nexus-midnight.svg" width="360" alt="NEXUS">
 
 # CASMI26: SOURCE_LABEL External Independence
 

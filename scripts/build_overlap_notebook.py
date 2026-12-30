@@ -64,11 +64,11 @@ ax.set_title('Executed exact-content overlap audit — not a model evaluation')
 plt.tight_layout()
 plt.show()
 """
-    cells = [M("""<img src="https://raw.githubusercontent.com/senanurcetin/enveda-casmi26/main/site/assets/nexusena-midnight.svg" alt="NEXUSENA official identity" width="360">
+    cells = [M("""<img src="https://raw.githubusercontent.com/senanurcetin/enveda-casmi26/main/site/assets/nexus-midnight.svg" alt="NEXUS official identity" width="360">
 
 # CASMI26: Exact Public-Example Overlap Audit
 
-**NEXUSENA / MOLECULAR IDENTIFICATION RESEARCH** · Senanur Cetin · Noncommercial research
+**NEXUS / MOLECULAR IDENTIFICATION RESEARCH** · Senanur Cetin · Noncommercial research
 
 The historical profile found coarse-key matches between public examples and training spectra. A rounded precursor, peak count and first peak cannot establish exact overlap. This notebook reruns that question on the attached public files, comparing **every stored fragment m/z and normalized intensity, in order, plus the unrounded precursor value**.
 

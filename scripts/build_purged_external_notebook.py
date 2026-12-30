@@ -125,7 +125,7 @@ output.write_text(json.dumps(report,indent=2,allow_nan=False)+'\\n')
 print('Completed separately registered purged-training external-family study; original novelty failures remain explicit.',flush=True)
 '''.replace("DATASET_LITERAL", repr(DATASETS)).replace("REGISTERED_COMMIT", repr(REGISTERED_COMMIT)).replace("AMENDMENT_HASH", repr(hashlib.sha256(
         (ROOT / "protocols/purged-external-v1-source-amendment.json").read_text(encoding="utf-8").encode()).hexdigest()))
-    nb = new_notebook(cells=[M('''<img src="https://raw.githubusercontent.com/senanurcetin/enveda-casmi26/main/site/assets/nexusena-midnight.svg" width="360" alt="NEXUSENA">
+    nb = new_notebook(cells=[M('''<img src="https://raw.githubusercontent.com/senanurcetin/enveda-casmi26/main/site/assets/nexus-midnight.svg" width="360" alt="NEXUS">
 
 # CASMI26: Purged Family External Validation
 
