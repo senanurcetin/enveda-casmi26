@@ -70,6 +70,19 @@
       "model_fitting_started": false,
       "reason": "NEXUSENA logo address and alternative text in cell 1. Saved without a run; version 2 supplies the results.",
       "publication": "reports/purged_external_publication.json"
+    },
+    {
+      "version": 4,
+      "checked_at": "2026-12-31T04:15:52+00:00",
+      "status": "RERUN_SAME_RESULTS",
+      "source_sha256": "9597b53fd38760f0c27df1c373fa002d5578c8372112439157bc780b9fed9111",
+      "source_matches": true,
+      "public": true,
+      "result_artifacts_inspected": true,
+      "model_results_inspected": true,
+      "model_fitting_started": true,
+      "reason": "Run of the unchanged source of version 3. No result value differs from version 2.",
+      "publication": "reports/purged_external_publication.json"
     }
   ],
   "url": "https://www.kaggle.com/code/senanuretin/casmi26-purged-family-external-validation",

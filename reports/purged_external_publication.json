@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-30T18:22:06+00:00",
+  "checked_at": "2026-12-31T04:15:52+00:00",
   "id": "senanuretin/casmi26-purged-family-external-validation",
   "url": "https://www.kaggle.com/code/senanuretin/casmi26-purged-family-external-validation",
   "latest_run_status": "COMPLETE",
   "public": true,
   "source_matches": true,
   "source_sha256": "9597b53fd38760f0c27df1c373fa002d5578c8372112439157bc780b9fed9111",
-  "published_version": 3,
+  "published_version": 4,
   "aggregate_artifact_sha256": "4a42c640699cb120f60f74f27de6301052a949091716fedff3e3bf99382bc59c",
   "status": "pass",
   "scope": "Fresh models with selected external families purged from all training/reference data; original-snapshot novelty feasibility remains unsuccessful; no independent laboratory replication",
@@ -15,6 +15,24 @@
     "checked_at": "2026-10-29T17:21:52.117358+00:00",
     "source_sha256": "9d7aeb3f4deb26cb724e2467ae577d02d4d7784c7e51d3659fd16064985e4643",
     "change_since": "Logo address and alternative text in cell 1; study code unchanged",
-    "note": "The published version was saved without a run, so its output file stays with the executed version. The aggregate artifact hash belongs to the executed version."
+    "note": "The study file in this repository and the aggregate artifact hash belong to this executed version. Version 3 was saved without a run; version 4 ran the same source again, see rerun."
+  },
+  "rerun": {
+    "version": 4,
+    "run_ended_at": "2026-12-31T02:46:05+00:00",
+    "output_file": "purged_external_study.json",
+    "output_bytes": 94221,
+    "output_sha256": "ea7975c6e046b17cf7b139d832874f9d40ebb68321432587a14bf73d0758fad2",
+    "compared_with_version": 2,
+    "changed_fields": [
+      "checked_at",
+      "elapsed_seconds",
+      "independence_audit/checked_at",
+      "purged_training/post_purge_independence/checked_at",
+      "training_seal/sealed_at",
+      "training_seal/purged_source_sha256/purge_report",
+      "training_seal_sha256"
+    ],
+    "note": "Same source as the version before it. No result value differs; the changed fields are run dates, run time and seal or report hashes."
   }
 }
