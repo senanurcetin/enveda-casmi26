@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-26T09:29:46.340306+00:00",
+  "checked_at": "2026-12-31T04:15:53+00:00",
   "attempts": [
     {
       "version": 1,
@@ -27,6 +27,16 @@
       "experimental_scores_inspected": false,
       "reason": "NEXUSENA logo address and alternative text in cell 1. Saved without a run; version 2 supplies the results.",
       "checked_at": "2026-12-30T18:22:06+00:00",
+      "publication_record": "reports/advanced_publication.json"
+    },
+    {
+      "version": 4,
+      "source_sha256": "cf75c395515a5a63829d186c2b636528537954bef05791bbac8937eb2edc0e5c",
+      "last_observed_status": "COMPLETE",
+      "scientific_status": "RERUN_SAME_RESULTS",
+      "experimental_scores_inspected": true,
+      "reason": "Run of the unchanged source of version 3. No result value differs from version 2.",
+      "checked_at": "2026-12-31T04:15:53+00:00",
       "publication_record": "reports/advanced_publication.json"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T18:22:05+00:00",
+  "checked_at": "2026-12-31T04:15:48+00:00",
   "publications": [
     {
       "id": "senanuretin/casmi26-a-bigger-candidate-pool-lowered-my-score",
@@ -10,7 +10,7 @@
       "source_sha256": "1b551219cfea1bd2e6126b6d775a00c366cd01be7c93221c8499fda046216623",
       "public": true,
       "scope": "Notebook demonstration and historical analysis; no full corrected-pipeline evaluation or competition submission",
-      "published_version": 6
+      "published_version": 7
     },
     {
       "id": "senanuretin/casmi26-your-ranker-learns-how-you-built-the-pool",
@@ -21,7 +21,7 @@
       "source_sha256": "d3630b44290686ffd485d5004ab96b8156ab73d198fc117199c4d76ef0b9b1f2",
       "public": true,
       "scope": "Notebook demonstration and historical analysis; no full corrected-pipeline evaluation or competition submission",
-      "published_version": 8
+      "published_version": 9
     }
   ],
   "status": "pass"
